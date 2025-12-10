@@ -4,18 +4,12 @@
 
 <script setup> 
     import Navbar from './components/Navbar.vue'
-    import Hero from './components/Hero.vue'
-    import HomeCards from './components/HomeCards.vue'
-    import JobListings from './components/JobListings.vue'
+    import { RouterView } from 'vue-router'
 </script>
 
 <template>
     <Navbar />
-        <!-- pass props to Hero component -->
-    <Hero title="Become an Anthony Bicomong" subtitle="Find the Bicomong ng buhay mo"/>
-    <HomeCards />
-    <JobListings />
-
+    <RouterView />
 
 </template>
 
